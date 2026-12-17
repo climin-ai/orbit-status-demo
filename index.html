@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Orbit Status — Service status dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="header-copy">
+          <p class="eyebrow">Orbit Status</p>
+          <h1>Service status dashboard</h1>
+          <p class="subtitle">
+            A clear view of fictional infrastructure health. Fictional demonstration data only —
+            no live systems are connected.
+          </p>
+        </div>
+      </header>
+
+      <main>
+        <section class="summary-grid" aria-label="Dashboard summary">
+          <article class="summary-card">
+            <p class="summary-label">Services monitored</p>
+            <p class="summary-value">5</p>
+            <p class="summary-note">Fictional services reporting</p>
+          </article>
+          <article class="summary-card">
+            <p class="summary-label">Operational services</p>
+            <p class="summary-value">5 / 5</p>
+            <p class="summary-note">No active incidents</p>
+          </article>
+          <article class="summary-card">
+            <p class="summary-label">30-day uptime</p>
+            <p class="summary-value">99.97%</p>
+            <p class="summary-note">Weighted demonstration average</p>
+          </article>
+          <article class="summary-card">
+            <p class="summary-label">Median response</p>
+            <p class="summary-value">31 ms</p>
+            <p class="summary-note">Across monitored services</p>
+          </article>
+        </section>
+
+        <section class="services-section" aria-labelledby="services-heading">
+          <div class="section-heading">
+            <div>
+              <h2 id="services-heading">Monitored services</h2>
+              <p class="section-description">
+                Representative metrics from the Orbit Status demonstration environment.
+              </p>
+            </div>
+            <p class="demo-note">Demonstration data</p>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <div class="service-top">
+                <div class="service-title">
+                  <h3>API Gateway</h3>
+                  <p class="service-description">Routes public requests and enforces rate limits.</p>
+                </div>
+                <span class="service-state">
+                  <span class="state-dot" aria-hidden="true"></span>
+                  Operational
+                </span>
+              </div>
+              <dl class="metrics">
+                <div class="metric">
+                  <dt>Uptime (30 days)</dt>
+                  <dd>99.98%</dd>
+                </div>
+                <div class="metric">
+                  <dt>Response (p95)</dt>
+                  <dd>42 ms</dd>
+                </div>
+                <div class="metric">
+                  <dt>Traffic</dt>
+                  <dd>18.4k req/min</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-card">
+              <div class="service-top">
+                <div class="service-title">
+                  <h3>Authentication</h3>
+                  <p class="service-description">Handles operator sign-in and session validation.</p>
+                </div>
+                <span class="service-state">
+                  <span class="state-dot" aria-hidden="true"></span>
+                  Operational
+                </span>
+              </div>
+              <dl class="metrics">
+                <div class="metric">
+                  <dt>Uptime (30 days)</dt>
+                  <dd>99.99%</dd>
+                </div>
+                <div class="metric">
+                  <dt>Response (p95)</dt>
+                  <dd>28 ms</dd>
+                </div>
+                <div class="metric">
+                  <dt>Activity</dt>
+                  <dd>2.1k sign-ins/min</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-card">
+              <div class="service-top">
+                <div class="service-title">
+                  <h3>Database</h3>
+                  <p class="service-description">Stores application records and configuration.</p>
+                </div>
+                <span class="service-state">
+                  <span class="state-dot" aria-hidden="true"></span>
+                  Operational
+                </span>
+              </div>
+              <dl class="metrics">
+                <div class="metric">
+                  <dt>Uptime (30 days)</dt>
+                  <dd>99.97%</dd>
+                </div>
+                <div class="metric">
+                  <dt>Query (p95)</dt>
+                  <dd>12 ms</dd>
+                </div>
+                <div class="metric">
+                  <dt>Load</dt>
+                  <dd>640 queries/sec</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-card">
+              <div class="service-top">
+                <div class="service-title">
+                  <h3>File Storage</h3>
+                  <p class="service-description">Keeps uploaded documents and preview assets.</p>
+                </div>
+                <span class="service-state">
+                  <span class="state-dot" aria-hidden="true"></span>
+                  Operational
+                </span>
+              </div>
+              <dl class="metrics">
+                <div class="metric">
+                  <dt>Uptime (30 days)</dt>
+                  <dd>99.95%</dd>
+                </div>
+                <div class="metric">
+                  <dt>Response (p95)</dt>
+                  <dd>31 ms</dd>
+                </div>
+                <div class="metric">
+                  <dt>Stored</dt>
+                  <dd>1.8 TB</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="service-card">
+              <div class="service-top">
+                <div class="service-title">
+                  <h3>Background Workers</h3>
+                  <p class="service-description">Processes queued jobs and scheduled maintenance.</p>
+                </div>
+                <span class="service-state">
+                  <span class="state-dot" aria-hidden="true"></span>
+                  Operational
+                </span>
+              </div>
+              <dl class="metrics">
+                <div class="metric">
+                  <dt>Uptime (30 days)</dt>
+                  <dd>99.96%</dd>
+                </div>
+                <div class="metric">
+                  <dt>Queue depth</dt>
+                  <dd>12 jobs</dd>
+                </div>
+                <div class="metric">
+                  <dt>Active workers</dt>
+                  <dd>4</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </section>
+
+        <section class="activity-section" aria-labelledby="activity-heading">
+          <div class="section-heading">
+            <div>
+              <h2 id="activity-heading">Recent activity</h2>
+              <p class="section-description">A short fictional timeline for demonstration purposes.</p>
+            </div>
+          </div>
+          <ol class="activity-list">
+            <li class="activity-item">
+              <span class="activity-time">09:30 UTC</span>
+              <span class="activity-text">
+                Routine health checks completed for all five demonstration services.
+              </span>
+            </li>
+            <li class="activity-item">
+              <span class="activity-time">08:15 UTC</span>
+              <span class="activity-text">
+                Background worker queue rebalanced across four fictional workers.
+              </span>
+            </li>
+            <li class="activity-item">
+              <span class="activity-time">07:40 UTC</span>
+              <span class="activity-text">
+                File storage cache refreshed with synthetic preview data.
+              </span>
+            </li>
+          </ol>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Orbit Status · Fictional demonstration environment · No live infrastructure data</p>
+      </footer>
+    </div>
+  </body>
+</html>
