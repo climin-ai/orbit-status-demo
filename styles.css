@@ -54,6 +54,31 @@ body {
   max-width: 760px;
 }
 
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  flex-shrink: 0;
+  border: 1px solid var(--status-border);
+  border-radius: 999px;
+  padding: 8px 14px;
+  background: var(--status-surface);
+  color: var(--status-ink);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.status-badge-dot {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 9px;
+  border-radius: 50%;
+  background: var(--status-dot);
+}
+
 .eyebrow {
   margin: 0 0 10px;
   color: var(--ink-secondary);
